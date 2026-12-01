@@ -115,7 +115,7 @@ export const rawAwardsExperiences: AwardExperienceItem[] = [
     badge: "Front-End Developer",
     description: "As a Front-End Developer Intern at Inagata, I contributed to the development of CBT Edupongo, a Computer-Based Test (CBT) platform designed to support digital examination processes for students, teachers, and administrators. Using Vue.js, Bootstrap, and JavaScript, I translated UI/UX designs into functional, responsive web interfaces across student, teacher, and admin dashboards while building reusable components and structured front-end code to maintain consistency across user roles. Additionally, I integrated REST APIs to manage data communication between front-end and back-end systems, collaborating closely with the Back-End Developer team to ensure seamless integration and reliable platform functionality.",
     highlights: ["Vue.js", "Bootstrap", "JavaScript", "Front-End Developer", "Computer Based Test", "CBT Edupongo"],
-    image: "/images/expawards/china.webp",
+    image: "/images/expawards/inagata.webp",
   },
 ];
 
